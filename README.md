@@ -10,3 +10,6 @@ This repository provides the core architectural implementation, GMM thresholding
 ## Reproducibility Requirements
 1. Install dependencies: `pip install torch scikit-learn pyyaml numpy`
 2. Run evaluation suite: `python evaluate_testbed.py`
+
+
+**Note**: Depending on when you execute the code, you may need to update the dependencies.
